@@ -1,3 +1,4 @@
+#!/usr/bin/env python3
 # mytvbox 聚合脚本：从近10天内更新的上游直播源仓库拉取、去重、生成 live.txt / hk_mo_tw.txt / live.m3u
 import json, re, sys, datetime, urllib.request
 
