@@ -1,2 +1,1 @@
-# mytvbox
-Private MyTVBox configuration repository
+IyBteXR2Ym94IOKAlCDph405L1RWQm94IOebtOaSremfs+i/kOWQiOamgua7tOS7tQoK6Ieq5Yqo5LuGIDxjb2RlPnNvdXJjZXMuanNvbjwvY29kZT4g5Yig5p2l55qE5YWs5byA5rOw5Zu+5p2D5o6B5p2/5pS+5Zy677yM6L+R5bmz5Y2V56eN5oqB5YWz6IGU5Ye6542l44CCCg==
