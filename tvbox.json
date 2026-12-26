@@ -1,8 +1,16 @@
 {
   "lives": [
-    {"name": "聚合直播(含港澳台)", "url": "https://raw.githubusercontent.com/sunday12333/mytvbox/main/live.txt", "epg": "https://raw.githubusercontent.com/fanmingming/live/main/e.xml"},
-    {"name": "港台澳专列", "url": "https://raw.githubusercontent.com/sunday12333/mytvbox/main/hk_mo_tw.txt", "epg": "https://raw.githubusercontent.com/fanmingming/live/main/e.xml"}
+    {
+      "name": "聚合直播(含港澳台)",
+      "url": "https://raw.githubusercontent.com/sunday12333/mytvbox/main/live.txt",
+      "epg": "https://raw.githubusercontent.com/fanmingming/live/main/e.xml"
+    },
+    {
+      "name": "港台澳专列",
+      "url": "https://raw.githubusercontent.com/sunday12333/mytvbox/main/hk_mo_tw.txt",
+      "epg": "https://raw.githubusercontent.com/fanmingming/live/main/e.xml"
+    }
   ],
-  "parses": [],
-  "spiders": []
+  "sites": [],
+  "spider": ""
 }
