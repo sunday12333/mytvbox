@@ -1,0 +1,30 @@
+{
+  "updated": "2026-12-26",
+  "window_days": 10,
+  "sources": [
+    {
+      "repo": "Supprise0901/TVBox_live",
+      "file": "live.txt"
+    },
+    {
+      "repo": "p11348/TVBox-Sources",
+      "file": "output/live.txt"
+    },
+    {
+      "repo": "anbola/tvbox",
+      "file": "lives/main.m3u"
+    },
+    {
+      "repo": "LIUJEI/ZBTV",
+      "file": "live/live.txt"
+    },
+    {
+      "repo": "Cx4x/xdd",
+      "file": "output/result.txt"
+    },
+    {
+      "repo": "alexyanghx/TV",
+      "file": "output/result.txt"
+    }
+  ]
+}
