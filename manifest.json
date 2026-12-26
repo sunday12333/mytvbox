@@ -1,0 +1,36 @@
+{
+  "updated": "2026-12-27",
+  "window_days": 10,
+  "stats": {
+    "total_entries": 5570,
+    "hmt_entries": 36,
+    "genres": 59,
+    "unique_channels": 1221
+  },
+  "sources": [
+    {
+      "repo": "Supprise0901/TVBox_live",
+      "file": "live.txt"
+    },
+    {
+      "repo": "p11348/TVBox-Sources",
+      "file": "output/live.txt"
+    },
+    {
+      "repo": "LIUJEI/ZBTV",
+      "file": "live/live.txt"
+    },
+    {
+      "repo": "Cx4x/xdd",
+      "file": "output/result.txt"
+    },
+    {
+      "repo": "alexyanghx/TV",
+      "file": "output/result.txt"
+    },
+    {
+      "repo": "anbola/tvbox",
+      "file": "lives/main.m3u"
+    }
+  ]
+}
