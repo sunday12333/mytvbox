@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2027-01-01",
   "window_days": 10,
   "stats": {
-    "total_entries": 5570,
-    "hmt_entries": 211,
-    "genres": 59,
-    "unique_channels": 1221
+    "total_entries": 6587,
+    "hmt_entries": 221,
+    "genres": 60,
+    "unique_channels": 1884
   },
   "sources": [
     {
